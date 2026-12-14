@@ -4,7 +4,7 @@ CMAKE_BUILD_DIR := $(CONAN_OUTPUT)/build/Release
 BIN_DIR := bin
 BINARY := viam-camera-ensenso
 
-export CONAN_FLAGS := -s:a build_type=Release -s:a compiler.cppstd=17 -pr:a bin/cppstd17.profile
+export CONAN_FLAGS := -s:a build_type=Release -s:a compiler.cppstd=20
 
 .PHONY: setup install-sdk build conan-build test-sdk check-sdk clean lint
 
