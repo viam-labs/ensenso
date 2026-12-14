@@ -74,7 +74,7 @@ if(BUILD_VIAM_MODULE)
     )
 
     # Compile features
-    target_compile_features(${PROJECT_NAME} PUBLIC cxx_std_17)
+    target_compile_features(${PROJECT_NAME} PUBLIC cxx_std_20)
 
     # Link libraries
     target_link_libraries(${PROJECT_NAME}

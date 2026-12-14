@@ -15,7 +15,7 @@ This module allows you to integrate Ensenso 3D cameras into your Viam-managed ro
 - Ensenso SDK 4.3+ installed (`/opt/ensenso/`)
 - Viam C++ SDK
 - CMake 3.20+
-- C++17 compatible compiler
+- C++20 compatible compiler
 
 ## Building
 
